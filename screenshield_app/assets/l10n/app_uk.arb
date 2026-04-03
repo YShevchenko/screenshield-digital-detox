@@ -1,0 +1,123 @@
+{
+  "@@locale": "uk",
+  "appName": "ScreenShield",
+  "silenceTheNoise": "Заглуши Шум.",
+  "yourDigitalSanctuary": "Ваш цифровий притулок активний. Оберiть фокус або встановiть нову межу.",
+  "scheduledBlocks": "Заплановані Блоки",
+  "addNewSchedule": "Додати Новий Розклад",
+  "startFocus": "Почати Фокус",
+  "deepFocusMode": "Режим Глибокого Фокусу",
+  "focusSession": "Сесія Фокусу",
+  "minutesAbbr": "хв",
+  "hoursAbbr": "год",
+  "home": "Головна",
+  "stats": "Статистика",
+  "settings": "Налаштування",
+  "schedule": "Розклад",
+  "todaysFocus": "Сьогоднiшнiй Фокус",
+  "dailyGoal": "Денна Мета",
+  "currentStreak": "Поточна Серія",
+  "days": "днів",
+  "day": "день",
+  "focusTime": "Час Фокусу",
+  "sessionsCompleted": "Завершені Сесії",
+  "startSession": "Почати Сесію",
+  "customMinutes": "Довільно",
+  "iNeedMyPhone": "Мені потрібен телефон",
+  "areYouSure": "Ви впевнені?",
+  "completeChallenge": "Виконайте завдання, щоб розблокувати телефон",
+  "mathChallenge": "Математичне Завдання",
+  "typingChallenge": "Завдання на Набір",
+  "patienceChallenge": "Завдання на Терпіння",
+  "solveProblem": "Розв'яжіть {count} задач правильно",
+  "@solveProblem": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "typeExactly": "Введіть текст точно так, як показано",
+  "waitPatiently": "Терпляче зачекайте 60 секунд",
+  "correct": "Правильно!",
+  "incorrect": "Неправильно, спробуйте знову",
+  "challengeComplete": "Завдання Виконано",
+  "sessionComplete": "Сесію Завершено!",
+  "greatWork": "Чудова робота, зберігаючи фокус!",
+  "focusedFor": "Ви фокусувались {minutes} хвилин",
+  "@focusedFor": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "earlyExit": "Сесію завершено достроково",
+  "keepGoing": "Продовжуйте!",
+  "thisWeek": "Цей Тиждень",
+  "thisMonth": "Цей Місяць",
+  "allTime": "За Весь Час",
+  "totalFocusTime": "Загальний Час Фокусу",
+  "averageDaily": "Середній за День",
+  "bestStreak": "Найкраща Серія",
+  "weeklyOverview": "Огляд Тижня",
+  "noDataYet": "Даних ще немає. Почніть першу сесію фокусу!",
+  "editSchedule": "Редагувати Розклад",
+  "startTime": "Час Початку",
+  "endTime": "Час Закінчення",
+  "recurringDays": "Дні Повторення",
+  "monday": "Пн",
+  "tuesday": "Вт",
+  "wednesday": "Ср",
+  "thursday": "Чт",
+  "friday": "Пт",
+  "saturday": "Сб",
+  "sunday": "Нд",
+  "save": "Зберегти",
+  "cancel": "Скасувати",
+  "delete": "Видалити",
+  "premium": "Преміум",
+  "upgradeToPro": "Оновити до ScreenShield Pro",
+  "premiumDescription": "Розблокуйте всі функції: необмежені розклади, всі типи завдань, Глибокий Фокус, графіки статистики та відстеження серій.",
+  "premiumPrice": "$14.99",
+  "oneTimePayment": "Одноразовий платіж",
+  "restore": "Відновити Покупки",
+  "strictMode": "Суворий Режим",
+  "strictModeDesc": "Вимкнути обхід під час сесій фокусу",
+  "notifications": "Сповіщення",
+  "notificationsDesc": "Керувати оповіщеннями та нагадуваннями",
+  "help": "Допомога та Підтримка",
+  "helpDesc": "Документація та FAQ",
+  "about": "Про ScreenShield",
+  "version": "Версія",
+  "privacyPolicy": "Політика Конфіденційності",
+  "termsOfService": "Умови Використання",
+  "dailyGoalMinutes": "Денна Мета (хвилини)",
+  "defaultSessionLength": "Тривалість Сесії за Замовчуванням",
+  "matchPercentage": "{percent}% Збіг",
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "problemsRemaining": "{count} залишилось",
+  "@problemsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "secondsRemaining": "{count}с залишилось",
+  "@secondsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "activeNow": "Зараз Активно",
+  "focusCompleted": "Сесію фокусу завершено",
+  "unlock": "Розблокувати",
+  "verifyIntent": "Підтвердити Намір",
+  "frictionDescription": "Тертя — охоронець фокусу. Виконайте завдання, щоб продовжити.",
+  "deepWorkQuote": "Глибока робота — це здатність зосереджуватися без відволікань на когнітивно складному завданні.",
+  "selectDuration": "Обрати Тривалість",
+  "or": "або",
+  "min25": "25 хв",
+  "min45": "45 хв",
+  "min60": "60 хв",
+  "min90": "90 хв"
+}

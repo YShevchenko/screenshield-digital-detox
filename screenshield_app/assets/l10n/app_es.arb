@@ -1,0 +1,123 @@
+{
+  "@@locale": "es",
+  "appName": "ScreenShield",
+  "silenceTheNoise": "Silencia el Ruido.",
+  "yourDigitalSanctuary": "Tu santuario digital esta activo. Elige tu enfoque o establece un nuevo limite.",
+  "scheduledBlocks": "Bloques Programados",
+  "addNewSchedule": "Agregar Nuevo Horario",
+  "startFocus": "Iniciar Enfoque",
+  "deepFocusMode": "Modo Enfoque Profundo",
+  "focusSession": "Sesion de Enfoque",
+  "minutesAbbr": "min",
+  "hoursAbbr": "h",
+  "home": "Inicio",
+  "stats": "Estadisticas",
+  "settings": "Ajustes",
+  "schedule": "Horario",
+  "todaysFocus": "Enfoque de Hoy",
+  "dailyGoal": "Meta Diaria",
+  "currentStreak": "Racha Actual",
+  "days": "dias",
+  "day": "dia",
+  "focusTime": "Tiempo de Enfoque",
+  "sessionsCompleted": "Sesiones Completadas",
+  "startSession": "Iniciar Sesion",
+  "customMinutes": "Personalizado",
+  "iNeedMyPhone": "Necesito mi telefono",
+  "areYouSure": "Estas seguro?",
+  "completeChallenge": "Completa el desafio para desbloquear tu telefono",
+  "mathChallenge": "Desafio Matematico",
+  "typingChallenge": "Desafio de Escritura",
+  "patienceChallenge": "Desafio de Paciencia",
+  "solveProblem": "Resuelve {count} problemas correctamente",
+  "@solveProblem": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "typeExactly": "Escribe el pasaje exactamente como se muestra",
+  "waitPatiently": "Espera pacientemente 60 segundos",
+  "correct": "Correcto!",
+  "incorrect": "Incorrecto, intenta de nuevo",
+  "challengeComplete": "Desafio Completado",
+  "sessionComplete": "Sesion Completada!",
+  "greatWork": "Gran trabajo manteniendote enfocado!",
+  "focusedFor": "Te enfocaste por {minutes} minutos",
+  "@focusedFor": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "earlyExit": "Sesion terminada antes de tiempo",
+  "keepGoing": "Sigue adelante!",
+  "thisWeek": "Esta Semana",
+  "thisMonth": "Este Mes",
+  "allTime": "Todo el Tiempo",
+  "totalFocusTime": "Tiempo Total de Enfoque",
+  "averageDaily": "Promedio Diario",
+  "bestStreak": "Mejor Racha",
+  "weeklyOverview": "Resumen Semanal",
+  "noDataYet": "Sin datos aun. Inicia tu primera sesion de enfoque!",
+  "editSchedule": "Editar Horario",
+  "startTime": "Hora de Inicio",
+  "endTime": "Hora de Fin",
+  "recurringDays": "Dias Recurrentes",
+  "monday": "L",
+  "tuesday": "M",
+  "wednesday": "Mi",
+  "thursday": "J",
+  "friday": "V",
+  "saturday": "S",
+  "sunday": "D",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "delete": "Eliminar",
+  "premium": "Premium",
+  "upgradeToPro": "Mejora a ScreenShield Pro",
+  "premiumDescription": "Desbloquea todas las funciones: horarios ilimitados, todos los tipos de friccion, Enfoque Profundo, graficos de estadisticas y seguimiento de rachas.",
+  "premiumPrice": "$14.99",
+  "oneTimePayment": "Pago unico",
+  "restore": "Restaurar Compras",
+  "strictMode": "Modo Estricto",
+  "strictModeDesc": "Deshabilitar la funcion de omision durante sesiones de enfoque",
+  "notifications": "Notificaciones",
+  "notificationsDesc": "Gestionar alertas y recordatorios de enfoque",
+  "help": "Ayuda y Soporte",
+  "helpDesc": "Documentacion y FAQ",
+  "about": "Acerca de ScreenShield",
+  "version": "Version",
+  "privacyPolicy": "Politica de Privacidad",
+  "termsOfService": "Terminos de Servicio",
+  "dailyGoalMinutes": "Meta Diaria (minutos)",
+  "defaultSessionLength": "Duracion de Sesion Predeterminada",
+  "matchPercentage": "{percent}% Coincidencia",
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "problemsRemaining": "{count} restantes",
+  "@problemsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "secondsRemaining": "{count}s restantes",
+  "@secondsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "activeNow": "Activo Ahora",
+  "focusCompleted": "Sesion de enfoque completada",
+  "unlock": "Desbloquear",
+  "verifyIntent": "Verificar Intencion",
+  "frictionDescription": "La friccion es la guardiana del enfoque. Completa la tarea para continuar.",
+  "deepWorkQuote": "El trabajo profundo es la capacidad de concentrarse sin distraccion en una tarea cognitivamente exigente.",
+  "selectDuration": "Seleccionar Duracion",
+  "or": "o",
+  "min25": "25 min",
+  "min45": "45 min",
+  "min60": "60 min",
+  "min90": "90 min"
+}

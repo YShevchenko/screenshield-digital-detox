@@ -1,0 +1,123 @@
+{
+  "@@locale": "de",
+  "appName": "ScreenShield",
+  "silenceTheNoise": "Stille den Larm.",
+  "yourDigitalSanctuary": "Dein digitales Heiligtum ist aktiv. Wahle deinen Fokus oder setze eine neue Grenze.",
+  "scheduledBlocks": "Geplante Blocke",
+  "addNewSchedule": "Neuen Zeitplan hinzufugen",
+  "startFocus": "Fokus starten",
+  "deepFocusMode": "Tiefer Fokus-Modus",
+  "focusSession": "Fokus-Sitzung",
+  "minutesAbbr": "Min",
+  "hoursAbbr": "Std",
+  "home": "Start",
+  "stats": "Statistik",
+  "settings": "Einstellungen",
+  "schedule": "Zeitplan",
+  "todaysFocus": "Heutiger Fokus",
+  "dailyGoal": "Tagesziel",
+  "currentStreak": "Aktuelle Serie",
+  "days": "Tage",
+  "day": "Tag",
+  "focusTime": "Fokuszeit",
+  "sessionsCompleted": "Abgeschlossene Sitzungen",
+  "startSession": "Sitzung starten",
+  "customMinutes": "Benutzerdefiniert",
+  "iNeedMyPhone": "Ich brauche mein Handy",
+  "areYouSure": "Bist du sicher?",
+  "completeChallenge": "Schliesse die Aufgabe ab, um dein Handy zu entsperren",
+  "mathChallenge": "Mathe-Aufgabe",
+  "typingChallenge": "Tipp-Aufgabe",
+  "patienceChallenge": "Geduld-Aufgabe",
+  "solveProblem": "Lose {count} Aufgaben korrekt",
+  "@solveProblem": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "typeExactly": "Tippe den Text genau wie oben gezeigt",
+  "waitPatiently": "Warte geduldig 60 Sekunden",
+  "correct": "Richtig!",
+  "incorrect": "Falsch, versuche es erneut",
+  "challengeComplete": "Aufgabe erledigt",
+  "sessionComplete": "Sitzung abgeschlossen!",
+  "greatWork": "Grossartige Arbeit, fokussiert zu bleiben!",
+  "focusedFor": "Du hast dich {minutes} Minuten fokussiert",
+  "@focusedFor": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "earlyExit": "Sitzung vorzeitig beendet",
+  "keepGoing": "Weiter so!",
+  "thisWeek": "Diese Woche",
+  "thisMonth": "Dieser Monat",
+  "allTime": "Gesamt",
+  "totalFocusTime": "Gesamte Fokuszeit",
+  "averageDaily": "Taglicher Durchschnitt",
+  "bestStreak": "Beste Serie",
+  "weeklyOverview": "Wochenubersicht",
+  "noDataYet": "Noch keine Daten. Starte deine erste Fokus-Sitzung!",
+  "editSchedule": "Zeitplan bearbeiten",
+  "startTime": "Startzeit",
+  "endTime": "Endzeit",
+  "recurringDays": "Wiederkehrende Tage",
+  "monday": "Mo",
+  "tuesday": "Di",
+  "wednesday": "Mi",
+  "thursday": "Do",
+  "friday": "Fr",
+  "saturday": "Sa",
+  "sunday": "So",
+  "save": "Speichern",
+  "cancel": "Abbrechen",
+  "delete": "Loschen",
+  "premium": "Premium",
+  "upgradeToPro": "Upgrade auf ScreenShield Pro",
+  "premiumDescription": "Alle Funktionen freischalten: unbegrenzte Zeitplane, alle Reibungsarten, tiefer Fokus, Statistiken und Serien-Tracking.",
+  "premiumPrice": "14,99 $",
+  "oneTimePayment": "Einmalige Zahlung",
+  "restore": "Kaufe wiederherstellen",
+  "strictMode": "Strenger Modus",
+  "strictModeDesc": "Umgehung wahrend Fokus-Sitzungen deaktivieren",
+  "notifications": "Benachrichtigungen",
+  "notificationsDesc": "Benachrichtigungen und Fokus-Erinnerungen verwalten",
+  "help": "Hilfe & Support",
+  "helpDesc": "Dokumentation & FAQ",
+  "about": "Uber ScreenShield",
+  "version": "Version",
+  "privacyPolicy": "Datenschutzrichtlinie",
+  "termsOfService": "Nutzungsbedingungen",
+  "dailyGoalMinutes": "Tagesziel (Minuten)",
+  "defaultSessionLength": "Standard-Sitzungslange",
+  "matchPercentage": "{percent}% Ubereinstimmung",
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "problemsRemaining": "{count} ubrig",
+  "@problemsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "secondsRemaining": "{count}s ubrig",
+  "@secondsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "activeNow": "Jetzt aktiv",
+  "focusCompleted": "Fokus-Sitzung abgeschlossen",
+  "unlock": "Entsperren",
+  "verifyIntent": "Absicht bestatigen",
+  "frictionDescription": "Reibung ist der Wachter des Fokus. Schliesse die Aufgabe ab, um fortzufahren.",
+  "deepWorkQuote": "Tiefes Arbeiten ist die Fahigkeit, sich ohne Ablenkung auf eine kognitiv anspruchsvolle Aufgabe zu konzentrieren.",
+  "selectDuration": "Dauer wahlen",
+  "or": "oder",
+  "min25": "25 Min",
+  "min45": "45 Min",
+  "min60": "60 Min",
+  "min90": "90 Min"
+}

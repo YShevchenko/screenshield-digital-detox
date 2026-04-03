@@ -1,0 +1,123 @@
+{
+  "@@locale": "en",
+  "appName": "ScreenShield",
+  "silenceTheNoise": "Silence The Noise.",
+  "yourDigitalSanctuary": "Your digital sanctuary is active. Choose your focus or set a new boundary.",
+  "scheduledBlocks": "Your Scheduled Blocks",
+  "addNewSchedule": "Add New Schedule",
+  "startFocus": "Start Focus",
+  "deepFocusMode": "Deep Focus Mode",
+  "focusSession": "Focus Session",
+  "minutesAbbr": "min",
+  "hoursAbbr": "h",
+  "home": "Home",
+  "stats": "Stats",
+  "settings": "Settings",
+  "schedule": "Schedule",
+  "todaysFocus": "Today's Focus",
+  "dailyGoal": "Daily Goal",
+  "currentStreak": "Current Streak",
+  "days": "days",
+  "day": "day",
+  "focusTime": "Focus Time",
+  "sessionsCompleted": "Sessions Completed",
+  "startSession": "Start Session",
+  "customMinutes": "Custom",
+  "iNeedMyPhone": "I need my phone",
+  "areYouSure": "Are you sure?",
+  "completeChallenge": "Complete the challenge to unlock your phone",
+  "mathChallenge": "Math Challenge",
+  "typingChallenge": "Typing Challenge",
+  "patienceChallenge": "Patience Challenge",
+  "solveProblem": "Solve {count} problems correctly",
+  "@solveProblem": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "typeExactly": "Type the passage exactly as shown",
+  "waitPatiently": "Wait patiently for 60 seconds",
+  "correct": "Correct!",
+  "incorrect": "Incorrect, try again",
+  "challengeComplete": "Challenge Complete",
+  "sessionComplete": "Session Complete!",
+  "greatWork": "Great work staying focused!",
+  "focusedFor": "You focused for {minutes} minutes",
+  "@focusedFor": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "earlyExit": "Session ended early",
+  "keepGoing": "Keep going!",
+  "thisWeek": "This Week",
+  "thisMonth": "This Month",
+  "allTime": "All Time",
+  "totalFocusTime": "Total Focus Time",
+  "averageDaily": "Average Daily",
+  "bestStreak": "Best Streak",
+  "weeklyOverview": "Weekly Overview",
+  "noDataYet": "No data yet. Start your first focus session!",
+  "editSchedule": "Edit Schedule",
+  "startTime": "Start Time",
+  "endTime": "End Time",
+  "recurringDays": "Recurring Days",
+  "monday": "M",
+  "tuesday": "T",
+  "wednesday": "W",
+  "thursday": "Th",
+  "friday": "F",
+  "saturday": "S",
+  "sunday": "S",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "premium": "Premium",
+  "upgradeToPro": "Upgrade to ScreenShield Pro",
+  "premiumDescription": "Unlock all features: unlimited schedules, all friction types, Deep Focus, stats charts, and streak tracking.",
+  "premiumPrice": "$14.99",
+  "oneTimePayment": "One-time payment",
+  "restore": "Restore Purchases",
+  "strictMode": "Strict Mode",
+  "strictModeDesc": "Disable bypass functionality during focus sessions",
+  "notifications": "Notification Preferences",
+  "notificationsDesc": "Manage alerts & focus reminders",
+  "help": "Help & Support",
+  "helpDesc": "Documentation & FAQ",
+  "about": "About ScreenShield",
+  "version": "Version",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "dailyGoalMinutes": "Daily Goal (minutes)",
+  "defaultSessionLength": "Default Session Length",
+  "matchPercentage": "{percent}% Match",
+  "@matchPercentage": {
+    "placeholders": {
+      "percent": {"type": "int"}
+    }
+  },
+  "problemsRemaining": "{count} remaining",
+  "@problemsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "secondsRemaining": "{count}s remaining",
+  "@secondsRemaining": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "activeNow": "Active Now",
+  "focusCompleted": "Focus session completed",
+  "unlock": "Unlock",
+  "verifyIntent": "Verify Intent",
+  "frictionDescription": "Friction is the guardian of focus. Complete the task to proceed.",
+  "deepWorkQuote": "Deep work is the ability to focus without distraction on a cognitively demanding task.",
+  "selectDuration": "Select Duration",
+  "or": "or",
+  "min25": "25 min",
+  "min45": "45 min",
+  "min60": "60 min",
+  "min90": "90 min"
+}
