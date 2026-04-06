@@ -8,12 +8,12 @@ import 'domain/services/focus_engine.dart';
 import 'domain/services/stats_service.dart';
 import 'domain/services/quote_service.dart';
 import 'presentation/providers/app_provider.dart';
-import 'services/ad_service.dart';
 import 'services/iap_service.dart';
 import 'services/blocking_service.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
 
   // Lock orientation to portrait
   await SystemChrome.setPreferredOrientations([
@@ -32,22 +32,12 @@ void main() async {
   BlockingService.initForegroundTask();
 
   // Initialize services
-  final adService = AdService();
   final iapService = IapService();
   final focusEngine = FocusEngine();
   final statsService = StatsService();
   final quoteService = QuoteService();
   final sessionRepo = SessionRepositoryImpl();
   final scheduleRepo = ScheduleRepositoryImpl();
-
-  // Initialize async services
-  try {
-    await adService.initialize();
-    adService.loadBannerAd();
-    adService.loadInterstitialAd();
-  } catch (_) {
-    // AdMob may not be available on all devices
-  }
 
   await iapService.initialize();
 
